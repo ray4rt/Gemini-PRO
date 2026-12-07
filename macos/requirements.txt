@@ -1,0 +1,3 @@
+# Dependensi versi mac (diinstal otomatis ke .venv oleh "instalasi-lingkungan-satu-klik.command")
+# Hanya 16.x yang punya Java bridge; 17.x akan membuat skrip Frida langsung error
+frida==16.5.9
