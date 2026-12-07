@@ -35,8 +35,8 @@ Versi Mac merupakan hasil migrasi dari versi Windows sekaligus perbaikan bug, pe
 ## Mulai cepat (macOS)
 
 ```bash
-git clone https://github.com/YOUYCG/google-ai-pro-trial-toolkit.git
-cd google-ai-pro-trial-toolkit/macos
+git clone https://github.com/ray4rt/Gemini-PRO.git
+cd ray4rt/Gemini-PRO/macos
 
 # Modul billing disiapkan sendiri (lihat di bawah)
 mkdir -p _plan_a_lib/modules && cp /path/to/your/module_910.apk _plan_a_lib/modules/
